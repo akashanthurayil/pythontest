@@ -1,0 +1,9 @@
+{% extends 'shortener/base.html' %}
+{% block content %}
+<div class="card p-4 text-center">
+    <h3>Your shortened URL:</h3>
+    <p><a href="{{ short_url }}">{{ short_url }}</a></p>
+    <p>Original: {{ original_url }}</p>
+    <a href="/" class="btn btn-success">Create Another</a>
+</div>
+{% endblock %}

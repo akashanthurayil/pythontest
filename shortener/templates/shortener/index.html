@@ -1,0 +1,10 @@
+{% extends 'shortener/base.html' %}
+{% block content %}
+<div class="card p-4">
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button class="btn btn-primary mt-3">Shorten URL</button>
+    </form>
+</div>
+{% endblock %}
